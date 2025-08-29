@@ -1,0 +1,30 @@
+{
+    "smtp": {
+        "server": "smtp.gmail.com",
+        "port": 587,
+        "username": "carlos.bermudez@api-ux.com",
+        "password": "AQUI_VA_TU_APP_PASSWORD_DE_GMAIL",
+        "use_tls": true,
+        "use_ssl": false,
+        "timeout": 30
+    },
+    "email": {
+        "from_email": "carlos.bermudez@api-ux.com",
+        "from_name": "Carlos Bermúdez - Sistema Automático",
+        "max_attachment_size_mb": 25
+    },
+    "sending": {
+        "delay_between_sends": 1.5,
+        "batch_size": 10
+    },
+    "filters": {
+        "default_lote": null,
+        "default_date_range_days": 30
+    },
+    "logging": {
+        "level": "INFO",
+        "log_file": "email_sender.log",
+        "max_log_size_mb": 10,
+        "backup_count": 5
+    }
+}

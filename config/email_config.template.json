@@ -1,0 +1,18 @@
+{
+  "smtp": {
+    "smtp_server": "smtp.gmail.com",
+    "smtp_port": 587,
+    "use_tls": true,
+    "use_ssl": false,
+    "username": "TU_EMAIL@gmail.com",
+    "password": "TU_APP_PASSWORD_DE_16_CARACTERES",
+    "timeout": 30
+  },
+  "email": {
+    "from_email": "TU_EMAIL@gmail.com",
+    "from_name": "Tu Nombre",
+    "to_email": "destinatario@dominio.com",
+    "to_name": "Nombre del Destinatario",
+    "max_attachment_size_mb": 25
+  }
+}

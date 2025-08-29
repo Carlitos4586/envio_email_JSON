@@ -1,0 +1,24 @@
+# Sistema de Envío de Correos Electrónicos
+# 
+# Este proyecto usa únicamente librerías estándar de Python
+# No se requieren instalaciones adicionales
+#
+# Versión mínima requerida: Python 3.7+
+# 
+# Librerías estándar utilizadas:
+# - smtplib (envío SMTP)
+# - email (composición de correos)
+# - json (parseo de archivos JSON)
+# - logging (sistema de logs)
+# - pathlib (manejo de rutas)
+# - dataclasses (modelos de datos)
+# - datetime (manejo de fechas)
+# - argparse (interfaz de línea de comandos)
+# - os (variables de entorno)
+# - sys (gestión de sistema)
+# - time (delays entre envíos)
+# - functools (decoradores)
+
+# No hay dependencias externas que instalar
+# Para verificar la versión de Python:
+# python --version
